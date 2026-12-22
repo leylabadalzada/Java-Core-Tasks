@@ -85,5 +85,4 @@ public class Main {
             System.out.print(evenArr[i] + " ");
         }
     }
-
 }
