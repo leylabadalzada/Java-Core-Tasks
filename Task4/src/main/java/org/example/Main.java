@@ -67,6 +67,9 @@ public class Main {
 
         //Task 6. Faktorial
         System.out.println("Faktorial is: " + faktorial(4));
+
+        //Task 7.
+        System.out.println(toUpper("salam"));
     }
 
     //Task 3. Methodlar
@@ -89,13 +92,25 @@ public class Main {
     }
 
     //Task 6. Faktorial: n ədədinin faktorialını qaytaran factorial(n) metodunu əvvəl dövrlə, sonra rekursiya ilə yazın.
+    static long result = 1;
     static long faktorial(int n){
-        if(n > 0) {
-            n *= faktorial(n-1);
-            n--;
-        }
 
-        return n;
+//        if(n > 0) {
+//             result *= n;
+//            faktorial(n-1);
+//        }
+//        return result;
+
+        return n > 0 ? n * faktorial(n-1) : 1;
     }
+
+    //Task 7. Böyük hərflə çap: İstifadəçidən söz alın və onu tam böyük hərflərlə çap edin. (Məsələn, "salam" → "SALAM")
+    static String toUpper(String word){
+        return word.toUpperCase();
+    }
+
+    //Task 8. Simvolun sayı: Verilmiş sözdə müəyyən bir simvolun (məsələn, 'a') neçə dəfə işləndiyini tapın.
+
+
 }
 
