@@ -47,5 +47,7 @@ public class Main {
         System.out.println("\nElectric car:");
         var electricCar = new ElectricCar("4", "benzin", "manuel", "changan", "q007", "2026", "Honkong", "0", 45000, "400 kWh", "2000");
         System.out.println(electricCar.showInfo());
+
+        electricCar.print(2, 3, 4, 5, 6);
     }
 }
