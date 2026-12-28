@@ -9,6 +9,11 @@ public class ElectricCar extends Car{
     }
 
 
+    public void print(Integer... nums){
+        for(Integer i : nums){
+            System.out.println(i);
+        }
+    }
     public String showInfo() {
         return "ElectricCar{" +
                 "batteryCapacity='" + batteryCapacity + '\'' +
